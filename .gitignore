@@ -1,0 +1,20 @@
+# Node.js
+node_modules/
+.DS_Store
+.env
+# TypeScript
+**/*.ts
+**/*.tsx
+# PostgreSQL
+*.dmp
+# Redis
+*.dump
+# React UI
+lms-ui/node_modules/
+lms-ui/dist/
+# Environment
+.env
+# Logs
+npm-debug.log
+# Misc
+*.tmp

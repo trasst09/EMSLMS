@@ -1,0 +1,41 @@
+{
+  "name": "math-lms",
+  "version": "1.0.0",
+  "description": "Learning Management System for Math Homework",
+  "main": "src/app.ts",
+  "scripts": {
+    "start": "node dist/app.js",
+    "dev": "concurrently "npm:dev:*"",
+    "dev:backend": "ts-node src/app.ts",
+    "dev:frontend": "cd lms-ui && npm start",
+    "build": "tsc && copyfiles -f lms-ui/build/* public/",
+    "install-all": "npm install && cd lms-ui && npm install"
+  },
+  "keywords": ["learning", "management", "system", "math", "homework"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.0",
+    "redis": "^4.6.6",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "concurrently": "^8.2.2",
+    "@types/node": "^20.10.5",
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.5",
+    "@types/helmet": "^4.0.3",
+    "@types/morgan": "^1.0.9",
+    "copyfiles": "^2.4.1",
+    "nodemon": "^3.0.1"
+  }
+}
